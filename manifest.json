@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "宏恩外挂 HongEn Hack",
+  "description": "网页外挂 UI + 恐龙游戏外挂 + 删除广告。",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "permissions": ["activeTab", "scripting"]
+}
